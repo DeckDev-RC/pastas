@@ -1,0 +1,8 @@
+.env
+__pycache__/
+output_agrupado/
+.gemini/
+*.pyc
+node_modules/
+.venv/
+venv/
